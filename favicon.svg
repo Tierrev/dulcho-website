@@ -1,5 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
-  <title>DULCHO</title>
-  <rect width="192" height="192" fill="#F5F0E7"/>
-  <path transform="translate(-210.6 -131.5) scale(1.4)" fill="#080808" fill-rule="evenodd" d="M177 121H214C241 121 261 137 261 162.5S241 204 214 204H177ZM196 137.5V187.5H213C231 187.5 241 178 241 162.5S231 137.5 213 137.5Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img"><title>DULCHO</title>
+<rect x="0" y="0" width="192" height="192" rx="0" fill="#F6F1E7"/><g transform="translate(96 96) scale(1.44) translate(-220 -162.5)"><g fill="#35190F" fill-rule="evenodd"><path id="D" d="M177 121H217C245 121 263 138 263 162.5C263 187 245 204 217 204H200C185.5 204 177 195.5 177 181Z M196 137.5V180C196 185 198.5 187.5 203.5 187.5H216C232.5 187.5 243.5 177.5 243.5 162.5C243.5 147.5 232.5 137.5 216 137.5Z"/></g></g>
 </svg>
